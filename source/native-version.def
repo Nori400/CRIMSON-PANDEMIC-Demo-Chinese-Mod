@@ -1,0 +1,19 @@
+LIBRARY version
+EXPORTS
+    GetFileVersionInfoA=Crimson_GetFileVersionInfoA
+    GetFileVersionInfoByHandle=Crimson_GetFileVersionInfoByHandle
+    GetFileVersionInfoExA=Crimson_GetFileVersionInfoExA
+    GetFileVersionInfoExW=Crimson_GetFileVersionInfoExW
+    GetFileVersionInfoSizeA=Crimson_GetFileVersionInfoSizeA
+    GetFileVersionInfoSizeExA=Crimson_GetFileVersionInfoSizeExA
+    GetFileVersionInfoSizeExW=Crimson_GetFileVersionInfoSizeExW
+    GetFileVersionInfoSizeW=Crimson_GetFileVersionInfoSizeW
+    GetFileVersionInfoW=Crimson_GetFileVersionInfoW
+    VerFindFileA=Crimson_VerFindFileA
+    VerFindFileW=Crimson_VerFindFileW
+    VerInstallFileA=Crimson_VerInstallFileA
+    VerInstallFileW=Crimson_VerInstallFileW
+    VerLanguageNameA=Crimson_VerLanguageNameA
+    VerLanguageNameW=Crimson_VerLanguageNameW
+    VerQueryValueA=Crimson_VerQueryValueA
+    VerQueryValueW=Crimson_VerQueryValueW
