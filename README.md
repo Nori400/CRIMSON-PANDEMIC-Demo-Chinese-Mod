@@ -30,7 +30,8 @@
 
 游戏内插入语言选项的代码放在 `source`，字体和第三方许可放在 `licenses`。可分享这个 ZIP，由接收者安装到自己的 Steam Demo。本包包含独立插件、译文和字体。
 
-给 Linux / Steam Deck 玩家的安装方法
+## 给 Linux / Steam Deck 玩家的安装方法
+
 1.手动复制文件
 解压压缩包，把 payload/ 里的 version.dll 和整个 CrimsonChinese 文件夹（保持原大小写），复制到游戏根目录（Steam 右键游戏 → 管理 → 浏览本地文件，放到与 CrimsonPandemic.exe 同级）。
 2.添加 Steam 启动项（关键，不加不会加载 version.dll）
