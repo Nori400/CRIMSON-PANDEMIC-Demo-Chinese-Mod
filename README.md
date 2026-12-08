@@ -15,9 +15,10 @@
 
 ## 给 Linux / Steam Deck 玩家的安装方法
 
-1.手动复制文件
-解压压缩包，把 payload/ 里的 version.dll 和整个 CrimsonChinese 文件夹（保持原大小写），复制到游戏根目录（Steam 右键游戏 → 管理 → 浏览本地文件，放到与 CrimsonPandemic.exe 同级）。
-2.添加 Steam 启动项Steam 右键游戏 → 属性 → 通用 → 启动选项，填入：WINEDLLOVERRIDES="version=n,b" %command%
+1.解压压缩包，把 payload/ 里的 version.dll 和整个 CrimsonChinese 文件夹（保持原大小写），复制到游戏根目录（Steam 右键游戏 → 管理 → 浏览本地文件，放到与 CrimsonPandemic.exe 同级）。
+
+2.添加 Steam 启动项Steam，右键游戏 → 属性 → 通用 → 启动选项，填入：WINEDLLOVERRIDES="version=n,b" %command%
+
 3.启动游戏，进设置把语言切到 简体中文 即可。
 
 如果进游戏后中文变成方块/口口：极少数旧版 Proton/Wine 下 AddFontResourceExW 动态注册私有字体可能不生效，把 CrimsonChinese/NotoSansSC.ttf 复制一份丢进游戏 Proton 前缀的 compatdata/5237110/pfx/drive_c/windows/Fonts/ 目录里就能解决。
